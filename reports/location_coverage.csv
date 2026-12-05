@@ -1,0 +1,9 @@
+measure,value
+training_location_count,39
+test_location_count,11
+test_location_names_found_in_training,1
+unseen_test_location_names,10
+test_rows_below_training_latitude_minimum,177
+test_rows_above_training_latitude_maximum,0
+test_rows_below_training_longitude_minimum,61
+test_rows_above_training_longitude_maximum,0

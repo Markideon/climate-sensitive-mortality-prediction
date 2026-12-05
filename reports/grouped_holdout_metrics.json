@@ -1,0 +1,19 @@
+{
+  "train_rows": 2693,
+  "validation_rows": 453,
+  "train_locations": 31,
+  "validation_locations": 8,
+  "f1_at_0_5": 0.7947019867549668,
+  "roc_auc": 0.8147392730726064,
+  "official_weighted_score": 0.8027169012820227,
+  "average_precision": 0.9008008511701803,
+  "balanced_accuracy": 0.6892968142968143,
+  "precision": 0.7817589576547231,
+  "recall": 0.8080808080808081,
+  "confusion_matrix": {
+    "tn": 89,
+    "fp": 67,
+    "fn": 57,
+    "tp": 240
+  }
+}

@@ -1,0 +1,23 @@
+# Raw mortality and climate data are intentionally excluded from version control.
+data/raw/*.csv
+data/raw/*.parquet
+
+# Local models and row-level predictions can expose information learned from
+# sensitive mortality records; keep these out of public commits by default.
+models/*.joblib
+models/*.pkl
+outputs/*.csv
+outputs/*.parquet
+
+# Python / notebook artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+*.egg-info/
+build/
+dist/

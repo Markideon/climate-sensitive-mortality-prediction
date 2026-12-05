@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "errors": [],
+  "warnings": [
+    "Only 1 of 11 test location names occur in training. Use location-grouped validation and report geographic generalization limits.",
+    "Test coordinates outside training min/max: latitude=177, longitude=61. This indicates covariate-range shift; it is not a coordinate-validity error."
+  ],
+  "training": {
+    "rows": 3146,
+    "columns": 13,
+    "unique_ids": 3146,
+    "duplicate_full_rows": 0,
+    "missing_cells": 0,
+    "locations": 39,
+    "date_min": "2007-10-02",
+    "date_max": "2022-12-13",
+    "target_counts": {
+      "0": 1099,
+      "1": 2047
+    },
+    "target_prevalence": 0.6506675143038779,
+    "locations_with_both_classes": 39,
+    "latitude_min": 0.0898191,
+    "latitude_max": 1.1878917,
+    "longitude_min": 30.7828167,
+    "longitude_max": 34.2266467
+  },
+  "test": {
+    "rows": 1030,
+    "columns": 12,
+    "unique_ids": 1030,
+    "duplicate_full_rows": 0,
+    "missing_cells": 0,
+    "locations": 11,
+    "date_min": "2007-11-24",
+    "date_max": "2022-05-17",
+    "latitude_min": -0.5902112,
+    "latitude_max": 0.7254216,
+    "longitude_min": 30.0569395,
+    "longitude_max": 33.5804269
+  },
+  "cross_split": {
+    "overlapping_ids": 0,
+    "overlapping_location_names": 1,
+    "test_locations_not_seen_in_training": 10,
+    "test_latitude_outside_training_range_rows": 177,
+    "test_longitude_outside_training_range_rows": 61
+  }
+}

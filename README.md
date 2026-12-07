@@ -1,7 +1,7 @@
 # Climate-Sensitive Mortality Prediction
 
-**Project author:** Nickel  
-**Git branch:** `nickel/climate-sensitive-mortality`  
+**Project author:** Nickel
+**Git branch:** `nickel/climate-sensitive-mortality`
 **Project type:** End-to-end supervised machine-learning classification
 
 ## Objective
